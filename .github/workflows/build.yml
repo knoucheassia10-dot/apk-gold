@@ -8,6 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip GoldFVG_Android_Project.zip
+      - run: '[ -f index.html ] && cp index.html GoldFVG/app/src/main/assets/index.html || true'
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
